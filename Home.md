@@ -8,3 +8,4 @@ Ther are some useful URLs.
 6. [Docker Nginx RTMP](https://github.com/TakuSemba/docker-nginx-rtmp)
 7. [Android RTMP Player](https://github.com/TakuSemba/RtmpPlayer)
 8. [Android HLS Player](https://github.com/TakuSemba/HlsPlayer)
+9. [Prosody is a server for XMPP - open technology for real-time communication](https://hub.docker.com/r/xamanu/xmpp-prosody)
